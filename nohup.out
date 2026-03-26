@@ -1,0 +1,171 @@
+Traceback (most recent call last):
+  File "sensor_reader.py", line 27, in <module>
+    cursor.execute(sql, values)
+  File "/home/pi/.local/lib/python3.7/site-packages/mysql/connector/cursor.py", line 551, in execute
+    self._handle_result(self._connection.cmd_query(stmt))
+  File "/home/pi/.local/lib/python3.7/site-packages/mysql/connector/connection.py", line 490, in cmd_query
+    result = self._handle_result(self._send_cmd(ServerCmd.QUERY, query))
+  File "/home/pi/.local/lib/python3.7/site-packages/mysql/connector/connection.py", line 395, in _handle_result
+    raise errors.get_exception(packet)
+mysql.connector.errors.DataError: 1136 (21S01): Column count doesn't match value count at row 1
+Traceback (most recent call last):
+  File "sensor_reader.py", line 28, in <module>
+    cursor.execute(sql, values)
+  File "/home/pi/.local/lib/python3.7/site-packages/mysql/connector/cursor.py", line 543, in execute
+    "Not all parameters were used in the SQL statement")
+mysql.connector.errors.ProgrammingError: Not all parameters were used in the SQL statement
+Data inserted:  31.0 36.0 2026-03-11 22:14:00.165502
+Data inserted:  31.0 37.0 2026-03-11 22:29:00.761098
+Data inserted:  31.0 37.0 2026-03-11 22:44:01.400013
+Data inserted:  31.0 37.0 2026-03-11 22:59:01.947835
+Data inserted:  31.0 37.0 2026-03-11 23:14:02.547224
+Data inserted:  31.0 37.0 2026-03-11 23:29:03.185017
+Data inserted:  31.0 37.0 2026-03-11 23:44:03.795713
+Data inserted:  31.0 37.0 2026-03-11 23:59:06.959303
+Data inserted:  31.0 37.0 2026-03-12 00:14:07.572495
+Data inserted:  31.0 37.0 2026-03-12 00:29:08.175242
+Data inserted:  31.0 37.0 2026-03-12 00:44:08.718918
+Data inserted:  31.0 37.0 2026-03-12 00:59:09.353291
+Data inserted:  31.0 38.0 2026-03-12 01:14:09.965232
+Data inserted:  31.0 38.0 2026-03-12 01:29:10.603975
+Data inserted:  31.0 38.0 2026-03-12 01:44:11.239230
+Data inserted:  31.0 38.0 2026-03-12 01:59:11.850184
+Data inserted:  31.0 38.0 2026-03-12 02:14:12.463593
+Data inserted:  31.0 38.0 2026-03-12 02:29:13.102715
+Data inserted:  31.0 38.0 2026-03-12 02:44:13.715541
+Data inserted:  31.0 38.0 2026-03-12 02:59:14.295638
+Data inserted:  31.0 38.0 2026-03-12 03:14:14.979068
+Data inserted:  31.0 39.0 2026-03-12 03:29:15.566870
+Data inserted:  31.0 39.0 2026-03-12 03:44:16.181034
+Data inserted:  31.0 39.0 2026-03-12 03:59:16.767776
+Data inserted:  31.0 39.0 2026-03-12 04:14:17.395930
+Data inserted:  30.0 39.0 2026-03-12 04:29:17.940399
+Data inserted:  30.0 39.0 2026-03-12 04:44:18.490810
+Data inserted:  30.0 39.0 2026-03-12 04:59:19.130316
+Data inserted:  30.0 39.0 2026-03-12 05:14:19.683057
+Data inserted:  30.0 39.0 2026-03-12 05:29:20.317513
+Data inserted:  30.0 39.0 2026-03-12 05:44:20.905582
+Data inserted:  30.0 39.0 2026-03-12 05:59:21.519092
+Data inserted:  30.0 39.0 2026-03-12 06:14:22.155133
+Data inserted:  30.0 39.0 2026-03-12 06:29:22.705336
+Data inserted:  30.0 39.0 2026-03-12 06:44:23.341725
+Data inserted:  30.0 39.0 2026-03-12 06:59:23.976171
+Data inserted:  30.0 40.0 2026-03-12 07:14:24.610481
+Data inserted:  30.0 40.0 2026-03-12 07:29:25.182973
+Data inserted:  30.0 40.0 2026-03-12 07:44:25.751569
+Data inserted:  30.0 40.0 2026-03-12 07:59:26.342678
+Data inserted:  30.0 40.0 2026-03-12 08:14:26.921571
+Data inserted:  30.0 40.0 2026-03-12 08:29:27.483561
+Data inserted:  30.0 40.0 2026-03-12 08:44:28.050710
+Data inserted:  30.0 40.0 2026-03-12 08:59:28.685281
+Data inserted:  30.0 40.0 2026-03-12 09:14:29.259387
+Data inserted:  30.0 40.0 2026-03-12 09:29:29.850058
+Data inserted:  30.0 40.0 2026-03-12 09:44:30.465104
+Data inserted:  30.0 39.0 2026-03-12 09:59:31.105013
+Data inserted:  30.0 39.0 2026-03-12 10:14:31.712387
+Data inserted:  30.0 38.0 2026-03-12 10:29:32.251647
+Data inserted:  30.0 37.0 2026-03-12 10:44:32.876145
+Data inserted:  30.0 36.0 2026-03-12 10:59:33.512616
+Data inserted:  31.0 37.0 2026-03-12 11:14:34.087528
+Data inserted:  31.0 38.0 2026-03-12 11:29:34.724936
+Data inserted:  31.0 38.0 2026-03-12 11:44:35.319499
+Data inserted:  31.0 38.0 2026-03-12 11:59:35.942295
+Data inserted:  31.0 37.0 2026-03-12 12:14:36.574633
+Data inserted:  31.0 37.0 2026-03-12 12:29:37.208126
+Data inserted:  31.0 34.0 2026-03-12 12:44:37.770335
+Data inserted:  31.0 34.0 2026-03-12 12:59:38.315115
+Data inserted:  31.0 34.0 2026-03-12 13:14:38.932289
+Data inserted:  31.0 34.0 2026-03-12 13:29:39.485716
+Data inserted:  31.0 34.0 2026-03-12 13:44:40.105000
+Data inserted:  31.0 34.0 2026-03-12 13:59:40.728509
+Data inserted:  31.0 33.0 2026-03-12 14:14:41.315135
+Data inserted:  31.0 33.0 2026-03-12 14:29:41.857193
+Data inserted:  31.0 32.0 2026-03-12 14:44:42.497676
+Data inserted:  31.0 32.0 2026-03-12 14:59:43.104539
+Data inserted:  31.0 32.0 2026-03-12 15:14:43.664527
+Data inserted:  31.0 32.0 2026-03-12 15:29:44.255202
+Data inserted:  31.0 32.0 2026-03-12 15:44:44.895641
+Data inserted:  31.0 32.0 2026-03-12 15:59:45.530860
+Data inserted:  32.0 33.0 2026-03-12 16:14:46.140680
+Data inserted:  32.0 33.0 2026-03-12 16:29:46.779381
+Data inserted:  32.0 33.0 2026-03-12 16:44:47.342551
+Data inserted:  32.0 33.0 2026-03-12 16:59:47.976973
+Data inserted:  31.0 33.0 2026-03-12 17:14:48.554843
+Data inserted:  31.0 33.0 2026-03-12 17:29:49.145248
+Data inserted:  31.0 33.0 2026-03-12 17:44:49.779606
+Data inserted:  31.0 33.0 2026-03-12 17:59:50.414035
+Data inserted:  31.0 33.0 2026-03-12 18:14:51.049914
+Data inserted:  31.0 33.0 2026-03-12 18:29:51.686524
+Data inserted:  31.0 33.0 2026-03-12 18:44:52.277213
+Data inserted:  31.0 33.0 2026-03-12 18:59:52.888290
+Data inserted:  31.0 33.0 2026-03-12 19:14:56.018811
+Data inserted:  31.0 34.0 2026-03-12 19:29:56.655147
+Data inserted:  31.0 34.0 2026-03-12 19:44:59.785142
+Data inserted:  31.0 34.0 2026-03-12 20:00:00.417035
+Data inserted:  31.0 34.0 2026-03-12 20:15:00.994289
+Data inserted:  31.0 34.0 2026-03-12 20:30:04.159433
+Data inserted:  31.0 34.0 2026-03-12 20:45:09.844428
+Data inserted:  31.0 34.0 2026-03-12 21:00:10.478887
+Data inserted:  31.0 34.0 2026-03-12 21:15:11.119592
+Data inserted:  31.0 34.0 2026-03-12 21:30:11.704857
+Data inserted:  31.0 34.0 2026-03-12 21:45:12.291376
+Data inserted:  31.0 34.0 2026-03-12 22:00:12.914760
+Data inserted:  31.0 35.0 2026-03-12 22:15:13.485465
+Data inserted:  31.0 35.0 2026-03-12 22:30:14.056319
+Data inserted:  31.0 35.0 2026-03-12 22:45:14.684857
+Data inserted:  31.0 35.0 2026-03-12 23:00:15.313152
+Data inserted:  31.0 35.0 2026-03-12 23:15:15.949344
+Data inserted:  31.0 35.0 2026-03-12 23:30:16.488193
+Data inserted:  31.0 35.0 2026-03-12 23:45:17.058149
+Data inserted:  31.0 35.0 2026-03-13 00:00:17.694793
+Data inserted:  31.0 35.0 2026-03-13 00:15:20.849769
+Data inserted:  31.0 35.0 2026-03-13 00:30:21.425731
+Data inserted:  31.0 35.0 2026-03-13 00:45:22.016442
+Data inserted:  31.0 35.0 2026-03-13 01:00:22.652910
+Data inserted:  31.0 35.0 2026-03-13 01:15:23.287220
+Data inserted:  31.0 35.0 2026-03-13 01:30:23.921227
+Data inserted:  31.0 35.0 2026-03-13 01:45:24.456562
+Data inserted:  31.0 35.0 2026-03-13 02:00:25.094940
+Data inserted:  31.0 35.0 2026-03-13 02:15:25.729309
+Data inserted:  31.0 35.0 2026-03-13 02:30:26.363359
+Data inserted:  31.0 35.0 2026-03-13 02:45:26.998214
+Data inserted:  31.0 35.0 2026-03-13 03:00:27.632978
+Data inserted:  31.0 35.0 2026-03-13 03:15:28.269708
+Data inserted:  31.0 35.0 2026-03-13 03:30:28.904202
+Data inserted:  31.0 35.0 2026-03-13 03:45:29.495991
+Data inserted:  31.0 35.0 2026-03-13 04:00:30.105890
+Data inserted:  31.0 35.0 2026-03-13 04:15:30.645265
+Data inserted:  31.0 35.0 2026-03-13 04:30:31.219087
+Data inserted:  31.0 35.0 2026-03-13 04:45:31.788907
+Data inserted:  31.0 35.0 2026-03-13 05:00:32.415190
+Data inserted:  31.0 35.0 2026-03-13 05:15:32.995261
+Data inserted:  31.0 35.0 2026-03-13 05:30:33.576589
+Data inserted:  31.0 35.0 2026-03-13 05:45:34.165122
+Data inserted:  31.0 35.0 2026-03-13 06:00:34.799486
+Data inserted:  30.0 35.0 2026-03-13 06:15:37.965893
+Data inserted:  30.0 35.0 2026-03-13 06:30:41.056553
+Data inserted:  30.0 35.0 2026-03-13 06:45:41.689659
+Data inserted:  30.0 35.0 2026-03-13 07:00:42.323329
+Data inserted:  30.0 35.0 2026-03-13 07:15:42.954769
+Data inserted:  30.0 35.0 2026-03-13 07:30:43.509442
+Data inserted:  30.0 35.0 2026-03-13 07:45:46.584346
+Data inserted:  30.0 35.0 2026-03-13 08:00:47.218606
+Data inserted:  30.0 35.0 2026-03-13 08:15:47.779511
+Data inserted:  30.0 35.0 2026-03-13 08:30:48.344956
+Data inserted:  30.0 35.0 2026-03-13 08:45:48.979878
+Data inserted:  30.0 35.0 2026-03-13 09:00:49.599900
+Data inserted:  30.0 35.0 2026-03-13 09:15:52.727549
+Data inserted:  30.0 35.0 2026-03-13 09:30:53.314494
+Data inserted:  30.0 35.0 2026-03-13 09:45:53.945276
+Data inserted:  30.0 33.0 2026-03-13 10:00:54.494973
+Data inserted:  31.0 29.0 2026-03-13 10:15:55.109886
+Data inserted:  31.0 27.0 2026-03-13 10:30:58.197063
+Data inserted:  31.0 29.0 2026-03-13 10:45:58.824340
+Data inserted:  31.0 31.0 2026-03-13 11:00:59.462877
+Data inserted:  31.0 31.0 2026-03-13 11:16:00.062811
+Data inserted:  31.0 32.0 2026-03-13 11:31:00.650498
+Data inserted:  31.0 31.0 2026-03-13 11:46:01.221794
+Data inserted:  31.0 31.0 2026-03-13 12:01:04.385194
+Data inserted:  31.0 31.0 2026-03-13 12:16:05.020200
+Data inserted:  31.0 31.0 2026-03-13 12:31:05.646756
+Data inserted:  31.0 31.0 2026-03-13 12:46:06.281570
